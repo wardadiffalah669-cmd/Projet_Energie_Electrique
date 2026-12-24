@@ -21,7 +21,7 @@ def main():
     duree = float(input("Durée d'utilisation (h):"))
    
     appareil = AppareilElectrique(nom, puissance, duree)
-    apparell.afficher()
+    appareil.afficher()
     
     
 if __name__=="__main__":
